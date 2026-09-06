@@ -14,7 +14,7 @@
   "dependencies": {
     "dotenv": "^16.4.7",
     "paracord": "github:mr-tech/paracord#master",
-    "statbot-utils": "github:DiscordStatbot/statbot-utils#invite-update"
+    "statbot-utils": "github:DiscordStatbot/statbot-utils#prod"
   },
   "devDependencies": {
     "@types/node": "^17.0.23",
