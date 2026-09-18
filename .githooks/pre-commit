@@ -1,0 +1,3 @@
+#!/bin/bash
+set -e
+node "$HOME/.claude/tools/comment-gate.js" "$(git rev-parse --show-toplevel)" --staged --gate
